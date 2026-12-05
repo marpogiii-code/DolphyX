@@ -24,7 +24,7 @@ val appDeveloper = configValue("dolphyx.developer", "mrSpy")
 val appWebsite = configValue("dolphyx.website", "aegissoft.com.tr")
 val appGithubUrl = configValue("dolphyx.githubUrl", "https://github.com/MrSpy00/DolphyX")
 val appUpstreamUrl = configValue("dolphyx.upstreamUrl", "https://github.com/unvoiddd/Dolphy-App")
-val appDefaultLanguage = configValue("dolphyx.defaultLanguage", "tr")
+val appDefaultLanguage = configValue("dolphyx.defaultLanguage", "en")
 
 android {
   namespace = "com.aegissoft.dolphyx"

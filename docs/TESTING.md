@@ -16,11 +16,11 @@ Interaction checks run on the same build:
 
 | Check | Method | Result |
 | :--- | :--- | :--- |
-| Dock navigation | Tapped each slot in order (Bluetooth → İşlevler → Ayarlar) | Correct screen every time |
-| NFC segmented tabs | Tapped Oku / Yaz / Emüle / Kasa and asserted tab body | Correct body each time |
-| IR segmented tabs | Tapped Gözat / Evrensel / Favoriler / Özel | Correct body each time |
+| Dock navigation | Tapped each slot in order (Bluetooth → Functions → Settings) | Correct screen every time |
+| NFC segmented tabs | Tapped Read / Write / Emulate / Vault and asserted tab body | Correct body each time |
+| IR segmented tabs | Tapped Browse / Universal / Favorites / Custom | Correct body each time |
 | Tools catalogue | Tapped every row from the first screen and after scrolling | All rows reached their route |
-| Theme switch | Tapped Sistem / Koyu / Açık in settings | Applied without restart |
+| Theme switch | Tapped System / Dark / Light in settings | Applied without restart |
 | LAN under VPN | Opened scanner with an active VPN | Scan disabled, explicit warning, no fake hosts |
 
 | Suite | Tests | Coverage |
